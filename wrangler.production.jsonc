@@ -3,7 +3,10 @@
   "name": "rays-dev",
   "account_id": "8b28fa88750c1aa6dd53f5537a849eb5",
   "compatibility_date": "2026-10-04",
+  "main": "worker/index.mjs",
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     "directory": "./dist/client",
     "not_found_handling": "404-page"
   }

@@ -14,17 +14,17 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://rays-dev.com'),
-  title: 'RAYS — やってみたいを、つくってみる。',
+  title: 'RAYS — 動画・アプリ・小説のポートフォリオ',
   icons: {
     icon: { url: '/favicon-rays-v2.png', type: 'image/png', sizes: '64x64' },
     apple: '/apple-touch-icon-rays-v2.png',
   },
   description:
-    'RAYSのポートフォリオ。ゲーム、数学、Webアプリを、触って遊べる形にしています。',
+    '動画も、アプリも、物語も。RAYSの作品を、動画・アプリ・小説の3つのカテゴリで紹介します。',
   openGraph: {
-    title: 'RAYS — やってみたいを、つくってみる。',
+    title: 'RAYS — 動画・アプリ・小説のポートフォリオ',
     description:
-      'ゲーム、数学、Webアプリを、触って遊べる形にしています。',
+      '好奇心から、つくっています。動画・アプリ・小説の作品ポートフォリオ。',
     url: 'https://rays-dev.com',
     siteName: 'RAYS',
     locale: 'ja_JP',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'RAYS — やってみたいを、つくってみる。',
+    title: 'RAYS — 動画・アプリ・小説のポートフォリオ',
     description:
       'ゲーム、数学、Webアプリを、触って遊べる形にしています。',
     images: ['/og-rays.png'],

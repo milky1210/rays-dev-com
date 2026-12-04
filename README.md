@@ -2,6 +2,35 @@
 
 Public URL: https://rays-dev.com/
 
+## ポートフォリオの構成
+
+- 動画: `/#videos`。YouTubeの公開フィードの最新15件を、新しい順・人気順に表示する。
+- アプリ: `/#apps`。画像付きカード5件。フーリエは `https://fourier.rays-dev.com/` の「フーリエ早押し」を掲載する。
+- 小説: `/#novels`。`novel/manuscript` から取り込んだ6章。読書ページは `/novels/chapter_01/` など。
+
+上部タブ・横スワイプ・左右ボタン・左右矢印キーで切り替わり、RAYSの撮影・開発・執筆ポーズも切り替わる。
+各カテゴリ内は縦スクロールで作品を閲覧する。
+
+### YouTube自動更新
+
+`.github/workflows/videos.yml` が3時間ごとにYouTubeの公開Atomフィードを取得し、同じリポジトリの生成データ専用ブランチ `video-feed` へ保存する。
+GitHub標準の `GITHUB_TOKEN` を使うため、YouTube APIキーやCloudflareのデプロイトークンは不要。
+このブランチにサイトのソースを編集しない。`main` がサイトソースのSSOTである。
+
+`/api/videos` はCloudflare Workerから生成データを読み込み、最大5分キャッシュする。
+取得に失敗した場合はビルドに含めた `public/data/videos.json` に戻る。
+人気順は最新15件の再生数順で、全期間のランキングではない。
+約24時間前の観測が揃うと、その差分から「最近の伸び」も表示する。初回は伸びの数値を表示しない。
+初回以降のデータ更新にサイト本体の再デプロイは不要。
+
+```sh
+gh workflow run videos.yml --repo milky1210/rays-dev-com
+```
+
+本文は `content/novels/chapter_*.md`、アプリ情報は `lib/portfolio-data.ts` を編集する。
+`npm run build` が章一覧と静的読書ページを再生成する。本文は元の `novel` フォルダと自動同期しない。
+RAYS画像・プロンプトの一覧は `docs/brand/portal-poses.md` に記載する。
+
 このフォルダ `C:\Users\mituk\hobby\rays-platform` と
 https://github.com/milky1210/rays-dev-com の `main` を管理元とする。
 旧Codex作業フォルダ、旧logCalDojoリポジトリ、Cloudflare画面上の直接編集は自動同期されない。
