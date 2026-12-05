@@ -1,7 +1,7 @@
 {
   "channelId": "UCzcwklkG8Gjdew3mDjttRcA",
   "channelUrl": "https://www.youtube.com/@rays-develop",
-  "updatedAt": "2026-12-05T09:22:18.744Z",
+  "updatedAt": "2026-12-05T12:26:22.491Z",
   "videos": [
     {
       "id": "IlYmzjjV7dc",
@@ -10,7 +10,7 @@
       "views": 1369,
       "thumbnail": "https://i.ytimg.com/vi/IlYmzjjV7dc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IlYmzjjV7dc",
-      "growth": null
+      "growth": 5
     },
     {
       "id": "UtomkX6uAAg",
@@ -19,7 +19,7 @@
       "views": 55,
       "thumbnail": "https://i.ytimg.com/vi/UtomkX6uAAg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UtomkX6uAAg",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "BEZcjOe9tzY",
@@ -28,7 +28,7 @@
       "views": 379,
       "thumbnail": "https://i.ytimg.com/vi/BEZcjOe9tzY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BEZcjOe9tzY",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "gI2EK6WnD4c",
@@ -37,7 +37,7 @@
       "views": 79,
       "thumbnail": "https://i.ytimg.com/vi/gI2EK6WnD4c/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gI2EK6WnD4c",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "84vsenM5PV4",
@@ -46,7 +46,7 @@
       "views": 59,
       "thumbnail": "https://i.ytimg.com/vi/84vsenM5PV4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=84vsenM5PV4",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "jO7LcVYjlRU",
@@ -55,7 +55,7 @@
       "views": 57,
       "thumbnail": "https://i.ytimg.com/vi/jO7LcVYjlRU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jO7LcVYjlRU",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "uvDFb5dvqNA",
@@ -64,7 +64,7 @@
       "views": 71,
       "thumbnail": "https://i.ytimg.com/vi/uvDFb5dvqNA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=uvDFb5dvqNA",
-      "growth": null
+      "growth": 1
     },
     {
       "id": "wo4hRyLHHF4",
@@ -73,7 +73,7 @@
       "views": 65,
       "thumbnail": "https://i.ytimg.com/vi/wo4hRyLHHF4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wo4hRyLHHF4",
-      "growth": null
+      "growth": 1
     },
     {
       "id": "T9nVTkmbZ08",
@@ -82,7 +82,7 @@
       "views": 81,
       "thumbnail": "https://i.ytimg.com/vi/T9nVTkmbZ08/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=T9nVTkmbZ08",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "Ds5DFAc5pLU",
@@ -91,7 +91,7 @@
       "views": 192,
       "thumbnail": "https://i.ytimg.com/vi/Ds5DFAc5pLU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Ds5DFAc5pLU",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "PNaVbN9O9n8",
@@ -100,7 +100,7 @@
       "views": 35,
       "thumbnail": "https://i.ytimg.com/vi/PNaVbN9O9n8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PNaVbN9O9n8",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "j8-EVrJRJn0",
@@ -109,7 +109,7 @@
       "views": 44,
       "thumbnail": "https://i.ytimg.com/vi/j8-EVrJRJn0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=j8-EVrJRJn0",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "AdLlaqirCrU",
@@ -118,7 +118,7 @@
       "views": 26,
       "thumbnail": "https://i.ytimg.com/vi/AdLlaqirCrU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AdLlaqirCrU",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "2DqelNQjcOc",
@@ -127,7 +127,7 @@
       "views": 52,
       "thumbnail": "https://i.ytimg.com/vi/2DqelNQjcOc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2DqelNQjcOc",
-      "growth": null
+      "growth": 0
     },
     {
       "id": "Yv-AHZ6F_x0",
@@ -136,7 +136,7 @@
       "views": 38,
       "thumbnail": "https://i.ytimg.com/vi/Yv-AHZ6F_x0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Yv-AHZ6F_x0",
-      "growth": null
+      "growth": 0
     }
   ]
 }
