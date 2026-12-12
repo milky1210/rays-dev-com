@@ -1,16 +1,16 @@
 {
   "channelId": "UCzcwklkG8Gjdew3mDjttRcA",
   "channelUrl": "https://www.youtube.com/@rays-develop",
-  "updatedAt": "2026-12-12T03:29:24.777Z",
+  "updatedAt": "2026-12-12T09:25:37.553Z",
   "videos": [
     {
       "id": "IlYmzjjV7dc",
       "title": "【ゲーム理論】たけのこニョッキ、何秒後にニョッキするのが最強？",
       "publishedAt": "2026-11-26T10:00:04+00:00",
-      "views": 1396,
+      "views": 1397,
       "thumbnail": "https://i.ytimg.com/vi/IlYmzjjV7dc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IlYmzjjV7dc",
-      "growth": 2
+      "growth": 3
     },
     {
       "id": "UtomkX6uAAg",
@@ -133,10 +133,10 @@
       "id": "Yv-AHZ6F_x0",
       "title": "【数学】空いている列を選ぶことが世界を救う？｜Power of Two Choicesを直感解説",
       "publishedAt": "2026-05-14T10:00:06+00:00",
-      "views": 38,
+      "views": 39,
       "thumbnail": "https://i.ytimg.com/vi/Yv-AHZ6F_x0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Yv-AHZ6F_x0",
-      "growth": 0
+      "growth": 1
     }
   ]
 }
