@@ -1,7 +1,7 @@
 {
   "channelId": "UCzcwklkG8Gjdew3mDjttRcA",
   "channelUrl": "https://www.youtube.com/@rays-develop",
-  "updatedAt": "2026-12-13T06:36:05.940Z",
+  "updatedAt": "2026-12-13T09:26:03.431Z",
   "videos": [
     {
       "id": "IlYmzjjV7dc",
@@ -10,7 +10,7 @@
       "views": 1403,
       "thumbnail": "https://i.ytimg.com/vi/IlYmzjjV7dc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IlYmzjjV7dc",
-      "growth": 7
+      "growth": 6
     },
     {
       "id": "UtomkX6uAAg",
@@ -136,7 +136,7 @@
       "views": 39,
       "thumbnail": "https://i.ytimg.com/vi/Yv-AHZ6F_x0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Yv-AHZ6F_x0",
-      "growth": 1
+      "growth": 0
     }
   ]
 }
